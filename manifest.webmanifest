@@ -1,0 +1,13 @@
+{
+  "name": "PrepMap: Meals & Grocery List",
+  "short_name": "PrepMap",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "web-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "web-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
